@@ -1,0 +1,41 @@
+# KH Shifat
+
+> KH Shifat (Hasan KH Shifat) is an AI expert, web designer and developer based in Singapore. He uses AI to design and build fast, mobile-friendly, conversion-focused websites, and builds AI workflows and AI voice assistants for small businesses and independent professionals such as salons, clinics, restaurants and contractors. He works with clients in Singapore, Bangladesh and worldwide.
+
+Website: https://hasankhshifat.com/
+Contact: contact@hasankhshifat.com, or the project inquiry form at https://hasankhshifat.com/contact
+Offer: a free 3-point website review (one conversion, one mobile and one trust/SEO observation for your current website).
+
+## Services
+
+- Website design: modern, responsive and conversion-focused websites built with AI-assisted workflows.
+- Business websites: professional company sites that build trust, explain what you do and bring in enquiries.
+- Landing pages: focused single pages for campaigns, launches and products.
+- E-commerce websites: online stores with clear product pages, simple checkout and mobile-first shopping.
+- UI/UX design: interfaces and dashboards that are clear to use, on-brand and ready for development.
+- Website maintenance: updates, fixes, speed checks and support.
+- AI solutions: AI for website content, copywriting, images and routine business tasks.
+- AI voice assistants: assistants that answer incoming calls, make approved outbound calls, respond to enquiries, book appointments, handle chats, suggest suitable products and share availability.
+
+## How he works
+
+1. Discovery: understand the business, audience and goals, and where AI can help.
+2. Design: visual direction, layout and user experience, with AI-assisted exploration.
+3. Development: a fast, responsive and functional website built with AI-assisted development.
+4. Launch: test, optimize and deploy.
+
+AI output is reviewed, and key decisions are confirmed with the client before anything goes live.
+
+## Pages
+
+- [Home](https://hasankhshifat.com/): who KH Shifat is and selected work
+- [Services](https://hasankhshifat.com/services): all services and frequently asked questions
+- [Projects](https://hasankhshifat.com/projects): website projects and concepts
+- [About](https://hasankhshifat.com/about): background, process and approach
+- [Contact](https://hasankhshifat.com/contact): project inquiry form and free website review
+
+## Selected projects
+
+- [Bridal Studio](https://ladiesparlor.pages.dev/): beauty / bridal website with packages and online booking
+- [Doctor Portfolio](https://doctor-portfolio-demo.pages.dev/): responsive doctor profile and appointment-booking website demo
+- [Cleaning Business Concept](https://mysamplewebsites.com/): cleaning-services website concept with service pricing and quote enquiries

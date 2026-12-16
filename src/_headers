@@ -1,0 +1,12 @@
+# The pages.dev copy of the site must not compete with hasankhshifat.com in search.
+https://portfolio-dzy.pages.dev/*
+  X-Robots-Tag: noindex
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/privacy
+  X-Robots-Tag: noindex, follow
