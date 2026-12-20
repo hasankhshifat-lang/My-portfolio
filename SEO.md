@@ -33,10 +33,9 @@
    `YOUR_...` placeholders, so the social icons link to `#`. Send the real profile URLs; they then go into the icons and
    the Person schema `sameAs` (the main way Google and AI engines confirm who a person is).
 4. Use the same one-line description everywhere (LinkedIn headline, Upwork, Fiverr, GitHub, Facebook):
-   "KH Shifat (Hasan KH Shifat), AI expert and web designer in Singapore: AI-powered websites and AI voice
+   "KH Shifat (Hasan KH Shifat), AI expert and web designer: AI-powered websites and AI voice
    assistants for small businesses." Consistent wording across sites is what AI assistants repeat.
 5. Earn mentions: link the portfolio from every client site footer you built ("Website by KH Shifat"), directory
-   profiles (Clutch, GoodFirms, DesignRush) and real client reviews (Google Business Profile if you serve walk-in
-   clients in Singapore).
+   profiles (Clutch, GoodFirms, DesignRush) and real client reviews.
 6. Monthly: ask ChatGPT, Perplexity and Google "who is KH Shifat", "Hasan KH Shifat web designer",
-   "AI web designer Singapore" (3 runs each) and note whether the site is cited.
+   "AI web designer" (3 runs each) and note whether the site is cited.

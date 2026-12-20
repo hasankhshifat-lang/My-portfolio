@@ -4,7 +4,7 @@
 const siteConfig = {
     name: "KH Shifat",
     title: "Web Designer & Developer",
-    location: "Singapore",
+    location: "",
     whatsapp: "8801743796216",   // digits with country code, no + or spaces. e.g. 6591234567
     email: "YOUR_EMAIL",
     website: "hasankhshifat.com",            // e.g. khshifat.com
