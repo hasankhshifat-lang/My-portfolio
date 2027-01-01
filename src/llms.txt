@@ -37,5 +37,6 @@ AI output is reviewed, and key decisions are confirmed with the client before an
 ## Selected projects
 
 - [Bridal Studio](https://ladiesparlor.pages.dev/): beauty / bridal website with packages and online booking
+- Maintenance Fault Tracker: 24/7 job tracking web app for a maintenance team, with live deadlines, phone alerts, shift reports, search and a parts store
 - [Doctor Portfolio](https://doctor-portfolio-demo.pages.dev/): responsive doctor profile and appointment-booking website demo
 - [Cleaning Business Concept](https://mysamplewebsites.com/): cleaning-services website concept with service pricing and quote enquiries
