@@ -239,7 +239,7 @@ if (viewer && vf) {
         viewer.hidden = false; document.body.style.overflow = "hidden";
         $("#vclose").focus();
     }
-    $$(".card a").forEach(a => a.addEventListener("click", e => {
+    $$(".card a:not([target])").forEach(a => a.addEventListener("click", e => {
         e.preventDefault();
         const u = a.getAttribute("href");
         const card = a.closest(".card"), title = card.querySelector("h3").textContent;
